@@ -915,3 +915,7 @@ config/database.yml
 *.zip
 
 # ===== END =====
+
+# --- Project overrides ---
+!data/
+!data/**/*.ts
